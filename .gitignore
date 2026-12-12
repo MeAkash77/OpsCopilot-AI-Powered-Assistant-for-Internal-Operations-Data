@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+.conda-env/
+venv/
+ENV/
+.env
+.env.*
+.python-version
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+coverage_html/
+.coverage*
+htmlcov/
+.coverage.*
+pip-wheel-metadata/
+__pypackages__/
+
+# Compiled translations
+*.mo
+*.pot
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.turbo/
+.vercel/
+.pnpm-store/
+.eslintcache
+*.tsbuildinfo
+coverage/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+.AppleDouble
+.LSOverride
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Databases
+*.sqlite3
+*.db
+
+# Certificates / keys
+*.pem
