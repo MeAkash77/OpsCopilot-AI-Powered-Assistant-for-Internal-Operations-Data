@@ -62,7 +62,7 @@ docker-compose.yml  Local infrastructure for Postgres, Redis, Qdrant, app contai
 ### 4.1 Clone the project
 
 ```bash
-git clone https://github.com/princeemensah/multi-tenant-rag.git
+git clone https://github.com/MeAkash77/OpsCopilot-AI-Powered-Assistant-for-Internal-Operations-Data.git
 cd multi-tenant-rag
 ```
 
